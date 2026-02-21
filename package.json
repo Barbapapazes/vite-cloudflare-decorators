@@ -16,5 +16,8 @@
   },
   "dependencies": {
     "agents": "^0.5.1"
+  },
+  "overrides": {
+    "esbuild": "^0.25.1"
   }
 }
