@@ -1,0 +1,20 @@
+{
+  "name": "vite-cloudflare-decorators",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "^1.25.2",
+    "typescript": "~5.9.3",
+    "vite": "^7.3.1",
+    "wrangler": "^4.67.0"
+  },
+  "dependencies": {
+    "agents": "^0.5.1"
+  }
+}
